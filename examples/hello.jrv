@@ -1,0 +1,9 @@
+capability fs.read
+
+intent greet{
+    "Hello from my custom language"
+}
+
+agent starter {
+    run greet
+}
